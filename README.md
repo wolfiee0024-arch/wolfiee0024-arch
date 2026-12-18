@@ -31,7 +31,7 @@ Team Decepticons · Python, Flask, Scapy, React, Vite, SQLite, Socket.IO A Layer
 
 🤖 Event Request Automation System
 
-Team B.R.I.C.S. · Python, FastAPI, Notion API, Groq (Llama 3.3 70B), Resend, Tally, Railway Automates college club event approvals end to end. Students describe an event in plain text on a Tally form, an AI parser structures it, and a clean row appears in Notion for the coordinator. Changing one Status field triggers an email decision to the student within 60 seconds, and every step is logged with a timestamp. Includes webhook verification, duplicate detection, retry handling and a daily stale-request reminder. Built for the Notion Track. 🔗 Repository · Live deployment
+Team B.R.I.C.S. · Python, FastAPI, Notion API, Groq (Llama 3.3 70B), Resend, Tally, Railway Automates college club event approvals end to end. Students describe an event in plain text on a Tally form, an AI parser structures it, and a clean row appears in Notion for the coordinator. Changing one Status field triggers an email decision to the student within 60 seconds, and every step is logged with a timestamp. Includes webhook verification, duplicate detection, retry handling and a daily stale-request reminder. Built for the Notion Track. Repository - https://github.com/wolfiee0024-arch/Event-Request-Automation-System 
 
 🌐 EnergonX: SOC & Threat Intelligence Platform
 
