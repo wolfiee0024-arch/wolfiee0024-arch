@@ -24,13 +24,18 @@ Interested in information security, networking, Linux and ethical hacking, and i
 | Security | Information security, networking, Linux, ethical hacking |
 | Soft skills | Communication, team coordination, leadership, event management |
 
-## 🚀 Projects
+## 🚀 Projects (team projects, built with my teammates)
+🛡️ X-ARP Defensor: ARP Spoofing Detection & SOC Dashboard
 
-| Project | Description |
-|---|---|
-| **[X-ARP-Detector](https://github.com/wolfiee0024-arch/X-ARP-Detector)** | A network security tool for detecting ARP-based attacks. *(Edit: add what it detects, language and how it works.)* |
-| **[Energon-X](https://github.com/wolfiee0024-arch/Energon-X)** | *(Edit: one line on what it does and the tech used.)* |
-| **[Event Management System](https://github.com/wolfiee0024-arch/)** | Automated event management system. *(Edit: add repo link and tech stack.)* |
+Team Decepticons · Python, Flask, Scapy, React, Vite, SQLite, Socket.IO A Layer-2 network threat detection and response platform. It sniffs ARP traffic with Scapy and checks it against a trusted IP-to-MAC baseline to flag spoofing in real time. An endpoint agent collects process and host telemetry, events are stored in SQLite for forensic review, and a React dashboard streams live alerts like a compact SOC console. Includes an optional active mitigation workflow. 🔗 Repository
+
+🤖 Event Request Automation System
+
+Team B.R.I.C.S. · Python, FastAPI, Notion API, Groq (Llama 3.3 70B), Resend, Tally, Railway Automates college club event approvals end to end. Students describe an event in plain text on a Tally form, an AI parser structures it, and a clean row appears in Notion for the coordinator. Changing one Status field triggers an email decision to the student within 60 seconds, and every step is logged with a timestamp. Includes webhook verification, duplicate detection, retry handling and a daily stale-request reminder. Built for the Notion Track. 🔗 Repository · Live deployment
+
+🌐 EnergonX: SOC & Threat Intelligence Platform
+
+Team Decepticons · React, TypeScript, Node.js, Express, Socket.IO, Python, Three.js A full-stack SOC dashboard with a 3D global attack map, CVE and CVSS threat intelligence views, a network reconnaissance module, real-time telemetry charts and a Python security engine for scanning and traffic analysis. 🔗 Repository · Live frontend
 
 ## 💼 Experience
 
