@@ -27,7 +27,7 @@ Interested in information security, networking, Linux and ethical hacking, and i
 ## 🚀 Projects (team projects, built with my teammates)
 🛡️ X-ARP Defensor: ARP Spoofing Detection & SOC Dashboard
 
-Team Decepticons · Python, Flask, Scapy, React, Vite, SQLite, Socket.IO A Layer-2 network threat detection and response platform. It sniffs ARP traffic with Scapy and checks it against a trusted IP-to-MAC baseline to flag spoofing in real time. An endpoint agent collects process and host telemetry, events are stored in SQLite for forensic review, and a React dashboard streams live alerts like a compact SOC console. Includes an optional active mitigation workflow. 🔗 Repository
+Team Decepticons · Python, Flask, Scapy, React, Vite, SQLite, Socket.IO A Layer-2 network threat detection and response platform. It sniffs ARP traffic with Scapy and checks it against a trusted IP-to-MAC baseline to flag spoofing in real time. An endpoint agent collects process and host telemetry, events are stored in SQLite for forensic review, and a React dashboard streams live alerts like a compact SOC console. Includes an optional active mitigation workflow. 🔗 Repository - https://github.com/wolfiee0024-arch/X-ARP-Detector
 
 🤖 Event Request Automation System
 
