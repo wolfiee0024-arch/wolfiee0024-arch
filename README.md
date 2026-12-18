@@ -35,7 +35,7 @@ Team B.R.I.C.S. · Python, FastAPI, Notion API, Groq (Llama 3.3 70B), Resend, Ta
 
 🌐 EnergonX: SOC & Threat Intelligence Platform
 
-Team Decepticons · React, TypeScript, Node.js, Express, Socket.IO, Python, Three.js A full-stack SOC dashboard with a 3D global attack map, CVE and CVSS threat intelligence views, a network reconnaissance module, real-time telemetry charts and a Python security engine for scanning and traffic analysis. 🔗 Repository · Live frontend
+Team Decepticons · React, TypeScript, Node.js, Express, Socket.IO, Python, Three.js A full-stack SOC dashboard with a 3D global attack map, CVE and CVSS threat intelligence views, a network reconnaissance module, real-time telemetry charts and a Python security engine for scanning and traffic analysis. 🔗 Repository · https://github.com/maniiverma/EnergonX-SOC
 
 ## 💼 Experience
 
